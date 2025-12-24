@@ -1,0 +1,21 @@
+# Text2VectorSQL Demo Dependencies
+
+# Core
+python-dotenv==1.0.0
+pandas==2.1.4
+numpy==1.26.2
+
+# Database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+pgvector==0.2.4
+
+# OpenAI (with compatible httpx)
+openai>=1.50.0
+httpx>=0.27.0,<0.29.0
+
+# Web UI
+streamlit==1.29.0
+
+# Utilities
+tqdm==4.66.1
